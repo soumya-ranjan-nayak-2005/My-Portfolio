@@ -764,7 +764,7 @@
     setSendEnabled(false);
     setSendState("loading");
 
-    const to = "sarbeswarpanda143@gmail.com";
+    const to = "contact@soumyaranjannayak.tech";
     const subject = `Portfolio contact from ${res.nameVal}`;
     const body =
       `Name: ${res.nameVal}\n` +
